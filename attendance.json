@@ -1,5 +1,5 @@
 {
-  "latestVersion": "3.0.3",
+  "latestVersion": "3.0.4",
   "downloadUrl": "https://github.com/Amigo-PT/ICF/releases/download/Amigo-Attendance/Amigo.Attendance.apk",
-  "releaseNotes": "• Enabled editing permissions for attendance days.\n• Unlocked access to the user profile page.\n• Optimized the payroll data retrieval mechanism.\n• Enhanced data synchronization reliability with the ERP system."
+  "releaseNotes": "• Enabled editing permissions for attendance days.\n• Unlocked access to the user profile page.\n• Optimized the payroll data retrieval mechanism.\n• Enhanced data synchronization reliability with the ERP system. \n• Add logo for App."
 }
