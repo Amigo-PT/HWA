@@ -1,5 +1,5 @@
 {
   "latestVersion": "4.0.0",
   "downloadUrl": "https://github.com/Amigo-PT/ICF/releases/download/Amigo-Attendance/Amigo.Attendance.apk",
-  "releaseNotes": "• Enabled editing permissions for attendance days.\n• Unlocked access to the user profile page.\n• Optimized the payroll data retrieval mechanism.\n• Enhanced data synchronization reliability with the ERP system. \n• Add logo for App."
+  "releaseNotes": "• Complete redesign with a modern One UI look.\n• Submit and cancel ERP requests from the app: leave, permission, business trip, and loan.\n• Track your requests with search and filters, and get notified when a request status changes or stays open too long.\n• New Your Day timeline with live remaining and worked counters.\n• Quick actions now mark today and open the matching request form in one tap.\n• Smarter notifications, including check-out reminders and the Wednesday PD meeting reminder.\n• Faster, more reliable ERP synchronization.\n• New app logo."
 }
